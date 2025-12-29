@@ -4,6 +4,7 @@ package es.bcnc.commercial.pricing.application.service;
 import es.bcnc.commercial.pricing.application.port.in.GetPriceUseCase;
 import es.bcnc.commercial.pricing.application.port.out.PriceRepositoryPort;
 import es.bcnc.commercial.pricing.domain.Price;
+import es.bcnc.commercial.pricing.exception.PriceNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

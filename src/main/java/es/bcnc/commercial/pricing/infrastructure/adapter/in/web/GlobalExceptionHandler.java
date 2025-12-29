@@ -1,7 +1,7 @@
 
 package es.bcnc.commercial.pricing.infrastructure.adapter.in.web;
 
-import es.bcnc.commercial.pricing.application.service.PriceNotFoundException;
+import es.bcnc.commercial.pricing.exception.PriceNotFoundException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.ExceptionHandler;
