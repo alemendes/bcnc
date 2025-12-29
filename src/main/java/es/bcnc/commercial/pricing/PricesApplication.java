@@ -1,0 +1,14 @@
+package es.bcnc.commercial.pricing;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+/**
+ * Main Spring Boot application.
+ */
+@SpringBootApplication
+public class PricesApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(PricesApplication.class, args);
+    }
+}
