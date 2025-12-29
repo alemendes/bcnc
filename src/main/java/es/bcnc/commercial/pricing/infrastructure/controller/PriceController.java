@@ -10,7 +10,11 @@ import org.springframework.web.bind.annotation.*;
 import java.time.LocalDateTime;
 
 /**
- * REST controller for price queries.
+ * REST controller that handles HTTP requests related to price queries.
+ * This controller exposes an endpoint to retrieve pricing information
+ * based on brand ID, product ID, and application date.
+ * 
+ * The controller follows RESTful principles and returns responses in JSON format.
  */
 @RestController
 @RequestMapping("/prices")

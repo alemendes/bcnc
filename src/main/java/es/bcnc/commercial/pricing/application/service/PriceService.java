@@ -9,6 +9,14 @@ import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
 
+/**
+ * Service implementation for price-related operations.
+ * This class implements the GetPriceUseCase interface and serves as the application
+ * service in the domain-driven design architecture.
+ * 
+ * It orchestrates the flow of data between the inbound port (use case) and
+ * the outbound port (repository).
+ */
 @Service
 @RequiredArgsConstructor
 public class PriceService implements GetPriceUseCase {

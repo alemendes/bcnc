@@ -6,7 +6,12 @@ import lombok.*;
 import java.time.LocalDateTime;
 
 /**
- * Price aggregate root.
+ * Represents a price entity in the domain model.
+ * This aggregate root contains all the pricing information for a product
+ * from a specific brand during a specific time period.
+ *
+ * The price is determined by the combination of brand, product, date range,
+ * and priority when multiple prices are applicable.
  */
 @Entity
 @Table(name = "PRICES")
